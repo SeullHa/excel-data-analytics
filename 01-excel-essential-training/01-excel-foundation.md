@@ -101,3 +101,28 @@
 
 ---
 
+## 4. Practice: Excel Feature Scavenger Hunt
+
+| Task | Navigation |
+|---|---|
+| Remove Gridlines | View > Gridlines |
+| Customize Quick Access Toolbar | Quick Access Toolbar Settings |
+| Middle Align | Home > Alignment > Middle Align |
+| Increase Indent | Home > Alignment > Increase Indent |
+| Insert a Rectangle | Insert > Shapes > Rectangle |
+| Change Shape Color | Shape Format > Shape Fill |
+| Remove Shape Outline | Shape Format > Shape Outline > No Outline |
+| Share Feedback | Help > Feedback |
+
+### Key Takeaways
+
+- Gridlines can be hidden without deleting data.
+- Middle Align centers contents vertically, while Center aligns contents horizontally.
+- Indentation changes formatting without modifying the actual cell value.
+- Shapes can be customized using Shape Fill and Shape Outline.
+
+### Mac Compatibility Note
+
+Some commands and customization options may differ between Mac and Windows versions of Excel.
+
+---
