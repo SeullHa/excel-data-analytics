@@ -5,6 +5,7 @@
 - **Platform:** LinkedIn Learning
 
 ---
+
 ## 1. A Guide to Data Entry Basics
 
 ### Data Entry and Cell Navigation
@@ -49,4 +50,21 @@
 - Unlike Wrap Text, a manual line break allows you to control exactly where a new line begins.
 
 ---
+accounting dollar sign -> negetive (), 0 -
+
+Format cell: cmd + 1
+
+Currency vs Accounting?
+dollar sign stuck to the numbers
+negative sign
+
+decimal -> comma , style
+
+format painter
+select what I want to copy -> format painter -> drag where I want to paste
+
+click format painter two times -> it stays active
+after all usage, press esc(escape)
+
+
 
