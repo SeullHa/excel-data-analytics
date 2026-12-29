@@ -50,21 +50,53 @@
 - Unlike Wrap Text, a manual line break allows you to control exactly where a new line begins.
 
 ---
-accounting dollar sign -> negetive (), 0 -
 
-Format cell: cmd + 1
+## 2. Quick Formatting for Clean Data
 
-Currency vs Accounting?
-dollar sign stuck to the numbers
-negative sign
+### Currency vs. Accounting Format
 
-decimal -> comma , style
+| Feature | Currency | Accounting |
+|---|---|---|
+| Dollar Sign | Appears next to the number. | Aligned on the left side of the cell. |
+| Negative Numbers | Typically displayed with a minus sign. | Typically displayed in parentheses. |
+| Zero Values | Displayed as 0.00. | Displayed as a dash (-). |
+| Common Use | General monetary values. | Financial statements and reports. |
 
-format painter
-select what I want to copy -> format painter -> drag where I want to paste
+### Format Cells
 
-click format painter two times -> it stays active
-after all usage, press esc(escape)
+- Press Cmd + 1 to open the Format Cells dialog box.
+- Customize number formats, alignment, fonts, borders, and other formatting options.
 
+### Number Formatting
+
+- Comma Style: Displays numbers with thousands separators.
+- Increase Decimal: Increases the number of displayed decimal places.
+- Decrease Decimal: Decreases the number of displayed decimal places.
+- Number formatting changes the appearance of a value without changing the underlying value.
+
+### Format Painter
+
+- Select the cell with the formatting you want to copy.
+- Click Format Painter.
+- Click or drag across the destination cells to apply the formatting.
+- Format Painter copies formatting, not cell values.
+
+#### Applying Formatting Multiple Times
+
+- Double-click Format Painter to keep it active.
+- Apply the formatting to multiple cells or ranges.
+- Press Esc to deactivate Format Painter.
+
+### Repeat the Last Action
+
+- Press Cmd + Y to repeat the last repeatable action.
+- Useful for applying the same formatting to multiple cells.
+
+### Selecting Non-Adjacent Cells
+
+- Hold Cmd while clicking individual cells or ranges.
+- This allows you to select multiple non-adjacent cells.
+
+---
 
 
